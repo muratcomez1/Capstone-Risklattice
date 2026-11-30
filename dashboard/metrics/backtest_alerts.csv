@@ -1,0 +1,5 @@
+rule,key,month_end,risk,process,evidence,events_after,loss_after,lead_time_days,impact_date,risk_name,today_date,caught_today
+Blind spot,PROC-02 / 7.1.3,2026-01-31,7.1.3,PROC-02,"3 events, €33K in 90 days, RCSA Green",20.0,175685.66,,,"Accounting, Reconciliation & Settlement Errors",,False
+Recurring cluster,6.2.4,2026-07-31,6.2.4,,6 small events across 3 departments in 90 days,12.0,1338.91,,,Misuse of Privileges,,False
+Blind spot,PROC-05 / 6.1.2,2026-10-31,6.1.2,PROC-05,"5 events, €26K in 90 days, RCSA Green",2.0,16072.4,,,Infrastructure Availability & Continuity,,False
+Systemic early warning,PROC-05 / 6.1.2,2026-11-30,6.1.2,PROC-05,"KRI red 2+ months; signals: SIG-035, SIG-039",0.0,0.0,24.0,2026-12-24,Infrastructure Availability & Continuity,,False

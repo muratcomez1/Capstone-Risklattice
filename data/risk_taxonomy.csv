@@ -1,0 +1,40 @@
+Risk_ID,Risk_Name,Level2_ID,Level2_Category,Level1_ID,Basel_Event_Type,Examples
+1.1.1,Bribery & Corruption Risks,1.1,Unauthorized Activity & Theft/Fraud,1,Internal Fraud,
+1.1.2,Asset Misappropriation / Embezzlement,1.1,Unauthorized Activity & Theft/Fraud,1,Internal Fraud,
+1.1.3,Other Internal Fraud,1.1,Unauthorized Activity & Theft/Fraud,1,Internal Fraud,"e.g. unauthorized trading, intentional misreporting of positions"
+2.1.1,Card Fraud,2.1,"Theft, Fraud & Systems Security",2,External Fraud,
+2.1.2,Transaction Related Fraud,2.1,"Theft, Fraud & Systems Security",2,External Fraud,
+2.1.3,Other External Fraud,2.1,"Theft, Fraud & Systems Security",2,External Fraud,"e.g. check/document forgery, identity theft, impersonation"
+3.1.1,Unfair Treatment of Employees,3.1,Employee Relations & Safe Environment,3,Employment Practices & Workplace Safety,"e.g. discrimination, harassment, wrongful termination"
+3.1.2,Health & Workplace Safety Malpractices,3.1,Employee Relations & Safe Environment,3,Employment Practices & Workplace Safety,
+3.1.3,"Compensation, Benefit & Termination Disputes",3.1,Employee Relations & Safe Environment,3,Employment Practices & Workplace Safety,
+4.1.1,Risk of Data Breaches,4.1,Data Privacy & Protection,4,"Clients, Products, Business Practices & Compliance",
+4.1.2,Violation of GDPR Rights & Data Protection Provisions,4.1,Data Privacy & Protection,4,"Clients, Products, Business Practices & Compliance",
+4.2.1,Failure on Transparency,4.2,Conduct & Customer Treatment,4,"Clients, Products, Business Practices & Compliance",
+4.2.2,Failure on Adequacy,4.2,Conduct & Customer Treatment,4,"Clients, Products, Business Practices & Compliance",e.g. suitability and appropriateness failures
+4.2.3,Failure on Fair Treatment,4.2,Conduct & Customer Treatment,4,"Clients, Products, Business Practices & Compliance","e.g. aggressive sales, predatory lending"
+4.2.4,Customer Complaints Not Properly Handled,4.2,Conduct & Customer Treatment,4,"Clients, Products, Business Practices & Compliance",
+4.3.1,A Change in Laws and Regulations,4.3,Regulatory Change,4,"Clients, Products, Business Practices & Compliance",
+4.4.1,Risk of Non-Conformity with Laws / Regulations,4.4,"Legal, Governance & Regulatory Compliance",4,"Clients, Products, Business Practices & Compliance",
+4.4.2,Invalidity and Incompleteness of Contractual Clauses,4.4,"Legal, Governance & Regulatory Compliance",4,"Clients, Products, Business Practices & Compliance",
+4.4.3,Violation of Independence of Control Functions,4.4,"Legal, Governance & Regulatory Compliance",4,"Clients, Products, Business Practices & Compliance",
+4.4.4,Failures in Mandatory Training Obligations,4.4,"Legal, Governance & Regulatory Compliance",4,"Clients, Products, Business Practices & Compliance",
+4.4.5,Improper Positioning of Employees,4.4,"Legal, Governance & Regulatory Compliance",4,"Clients, Products, Business Practices & Compliance","e.g. unlicensed staff, conflicts of interest"
+4.5.1,Failures in AML / AFC Monitoring during Customer KYC,4.5,Financial Crime (AML / AFC),4,"Clients, Products, Business Practices & Compliance",
+4.5.2,Failures in Customer Misconduct Prevention,4.5,Financial Crime (AML / AFC),4,"Clients, Products, Business Practices & Compliance","e.g. sanctions screening, transaction monitoring, market abuse"
+4.6.1,"Inappropriate Selection, Implementation, or Use of a Model",4.6,Model Risk,4,"Clients, Products, Business Practices & Compliance",
+5.1.1,Business Continuity - Damage to Physical Assets,5.1,Disasters & Other Events,5,Damage to Physical Assets,"e.g. natural disasters, fire, vandalism, terrorism"
+6.1.1,API (Service) Availability & Continuity,6.1,System Availability & Business Continuity,6,"Business Disruption, IT Systems & Cyber Security",
+6.1.2,Infrastructure Availability & Continuity,6.1,System Availability & Business Continuity,6,"Business Disruption, IT Systems & Cyber Security",
+6.1.3,Assets Availability & Continuity,6.1,System Availability & Business Continuity,6,"Business Disruption, IT Systems & Cyber Security",
+6.2.1,Risk of Assets Compromised via Malicious Code,6.2,Information & Cyber Security,6,"Business Disruption, IT Systems & Cyber Security",
+6.2.2,Risk of Information Leakage or Exposure,6.2,Information & Cyber Security,6,"Business Disruption, IT Systems & Cyber Security",
+6.2.3,Denial of Service Attacks,6.2,Information & Cyber Security,6,"Business Disruption, IT Systems & Cyber Security",
+6.2.4,Misuse of Privileges,6.2,Information & Cyber Security,6,"Business Disruption, IT Systems & Cyber Security",
+7.1.1,"Data Entry, Maintenance & Loading Errors",7.1,"Transaction Capture, Execution & Maintenance",7,"Execution, Delivery & Process Management",
+7.1.2,Failed Mandatory Reporting Obligations,7.1,"Transaction Capture, Execution & Maintenance",7,"Execution, Delivery & Process Management",regulatory / financial reporting
+7.1.3,"Accounting, Reconciliation & Settlement Errors",7.1,"Transaction Capture, Execution & Maintenance",7,"Execution, Delivery & Process Management",
+7.2.1,Missing or Incomplete Client Permissions / Disclaimers,7.2,"Customer Intake, Documentation & Account Management",7,"Execution, Delivery & Process Management",
+7.2.2,Unapproved Access Given to Accounts / Incorrect Client Records,7.2,"Customer Intake, Documentation & Account Management",7,"Execution, Delivery & Process Management",
+7.3.1,Outsourcing & Third-Party Vendor Failures,7.3,"Vendors, Suppliers & Third-Party Risk",7,"Execution, Delivery & Process Management",e.g. DORA / EBA compliance
+7.3.2,Vendor Disputes & SLA Breaches,7.3,"Vendors, Suppliers & Third-Party Risk",7,"Execution, Delivery & Process Management",

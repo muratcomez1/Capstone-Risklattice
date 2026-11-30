@@ -1,0 +1,5 @@
+Alert,First_alert,Evidence,Today,After
+"1 Blind spot: 7.1.3 Accounting, Reconciliation & Settlement Errors",Jan 2026,"3 events, €33K in 90 days, RCSA Green",Not raised,€176K net loss after the alert
+2 Recurring cluster: 6.2.4 Misuse of Privileges,Jul 2026,6 small events across 3 departments in 90 days,Not raised,€1K net loss after the alert
+3 Blind spot: 6.1.2 Infrastructure Availability & Continuity,Oct 2026,"5 events, €26K in 90 days, RCSA Green",Not raised,€16K net loss after the alert
+4 Systemic early warning: 6.1.2 Infrastructure Availability & Continuity,Nov 2026,"KRI red 2+ months; signals: SIG-035, SIG-039",Not raised,Impact predicted 24 Dec 2026 (24 days ahead)

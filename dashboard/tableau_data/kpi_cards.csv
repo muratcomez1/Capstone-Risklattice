@@ -1,0 +1,8 @@
+Metric,Value,Context
+1 Net operational loss (12 months),€725K,72% of the €1M loss appetite (assumption)
+2 Loss events not linked to any risk today,50 of 125 (40%),€193K of loss invisible to the risk register
+3 Largest risk share after AI tagging,33%,"7.1.3 Accounting, Reconciliation & Settlement Errors: 8% with today's tags; limit 20%"
+4 Green RCSA ratings contradicted,4 of 14,Losses or red KRIs say otherwise
+5 Early warnings in the backtest,4 vs 0,"Joined data with AI tags vs today's process, Dec 2025 - Nov 2026"
+6 Lead time of the systemic warning,24 days,"Patch backlog KRI red + ledger API migration, before predicted impact"
+7 AI tagging accuracy (n8n),72%,90/125 risks right (today's tags 48%); a person reviews every tag

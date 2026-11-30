@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operational Risk Intelligence – Round 1 Dashboard</title>
+<style>
+  :root { --ink:#222; --muted:#666; --line:#e3e3e3; --panel:#fafafa; --accent:#2F5D8A; --red:#C0392B; --amber:#E0A526; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.5; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 48px; }
+  .eyebrow { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; margin: 6px 0 12px; }
+  .lede { font-size: 18px; max-width: 760px; margin: 0 0 14px; }
+  .lede b { color: var(--red); }
+  .banner { display: inline-block; font-size: 12.5px; color: var(--muted); border: 1px dashed #bbb; border-radius: 6px; padding: 6px 10px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 28px 0 8px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .card .label { font-size: 13px; font-weight: 600; margin: 0; }
+  .card .big { font-family: Georgia, serif; font-size: 32px; line-height: 1.1; margin: 8px 0 6px; }
+  .card .big.red { color: var(--red); }
+  .card .sub { font-size: 12.5px; color: var(--muted); margin: 0; }
+  .bar { height: 8px; background: #e9e9e9; border-radius: 4px; margin: 8px 0 6px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--amber); }
+  h2 { font-size: 20px; margin: 40px 0 4px; }
+  .section-sub { color: var(--muted); margin: 0 0 14px; max-width: 760px; }
+  .panel { border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+  .panel img { width: 100%; height: auto; display: block; }
+  .caption { font-size: 13px; color: var(--muted); margin: 8px 4px 0; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 640px; }
+  th { text-align: left; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--line); padding: 6px 8px; }
+  td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; }
+  td.num { text-align: right; white-space: nowrap; }
+  .pill { display: inline-block; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); }
+  .pill.no { color: var(--red); border-color: var(--red); }
+  .bench { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .bench .fig { font-family: Georgia, serif; font-size: 24px; margin: 0 0 4px; }
+  .bench p { margin: 0 0 6px; font-size: 13.5px; }
+  .bench a { color: var(--muted); font-size: 12.5px; }
+  details { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; color: var(--muted); }
+  summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+  details li { margin-bottom: 4px; }
+  @media print { .panel, .card { break-inside: avoid; } details { display: block; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">Operational Risk Intelligence · Round 1 · Payment services fintech (~180 staff)</p>
+  <h1>Our risk data is hiding where we lose money</h1>
+  <p class="lede"><b>{{ uncl_pct }}</b> of our loss events were never linked to a risk. Once they are, <b>{{ top_name }}</b> turns out to be our largest risk at <b>{{ top_after }}</b> of all losses, yet our self-assessment rates it Green. In a 12-month backtest, AI-joined data would have raised <b>{{ n_alerts }}</b> early warnings. Today's process raised {{ n_today }}.</p>
+  <span class="banner">Company figures are synthetic sample data for this case (Dec 2025 – Nov 2026). Industry figures are sourced below. Assumptions are listed at the bottom.</span>
+
+  <div class="cards">
+    <div class="card">
+      <p class="label">Net operational loss</p>
+      <p class="big">{{ total }}</p>
+      <div class="bar"><span style="width: {{ appetite_bar }}%"></span></div>
+      <p class="sub">{{ appetite_pct }} of the {{ appetite }} yearly loss appetite used</p>
+    </div>
+    <div class="card">
+      <p class="label">Invisible losses</p>
+      <p class="big red">{{ uncl_pct }}</p>
+      <p class="sub">{{ uncl_events }} of {{ n_events }} events never mapped to a risk, worth {{ uncl_loss }}</p>
+    </div>
+    <div class="card">
+      <p class="label">Hidden concentration</p>
+      <p class="big{% if breach %} red{% endif %}">{{ top_after }}</p>
+      <p class="sub">{{ top_name }} after AI tagging (limit {{ limit }}). Today's tags show {{ top_before }}.</p>
+    </div>
+    <div class="card">
+      <p class="label">Green ratings contradicted</p>
+      <p class="big red">{{ contradicted }} <span style="font-size:18px;color:#666">of {{ green_total }}</span></p>
+      <p class="sub">Rated Green in the RCSA, but losses or red KRIs say otherwise</p>
+    </div>
+    <div class="card">
+      <p class="label">Early warnings (backtest)</p>
+      <p class="big">{{ n_alerts }} <span style="font-size:18px;color:#666">vs {{ n_today }} today</span></p>
+      <p class="sub">{{ loss_after }} of net loss happened after the AI would have alerted</p>
+    </div>
+  </div>
+
+  <h2 id="data-problem">1 · The data problem: losses we can't see</h2>
+  <p class="section-sub">Grey shows how losses look with today's manual tags. Blue shows the same losses once every event is mapped to one risk taxonomy. Red means the concentration limit is breached.</p>
+  <div class="panel">
+    <img src="{{ img_conc }}" alt="Share of losses by risk type, today's tags versus after AI tagging, with a {{ limit }} concentration limit">
+    <p class="caption">With today's tags, {{ top_name }} looks small ({{ top_before }}). After tagging it is the largest risk ({{ top_after }}) and breaches the {{ limit }} limit. You can't monitor a limit on data that isn't classified.</p>
+  </div>
+
+  <h2 id="early-warning">2 · Early warning, tested on the past year</h2>
+  <p class="section-sub">We replayed the year month by month. At each month end the rules only saw the data available on that day.</p>
+  <div class="panel">
+    <img src="{{ img_back }}" alt="Backtest timeline of loss events and the dates the AI would have alerted">
+  </div>
+  <div class="panel">
+    <img src="{{ img_conv }}" alt="Critical patch backlog KRI rising past the red threshold while a vendor audit and an API migration are announced">
+    <p class="caption">The patch backlog KRI was red for three months while a vendor audit and an API migration were announced. Each source alone looks routine. Together they justify an alert before an outage, not after.</p>
+  </div>
+  <div class="panel table-wrap">
+    <table>
+      <thead><tr><th>Alert</th><th>Risk</th><th>First raised</th><th>Evidence at that moment</th><th>What happened after</th><th>Raised today?</th></tr></thead>
+      <tbody>
+      {% for a in alerts %}
+        <tr><td>{{ a.rule }}</td><td>{{ a.risk }}<br><span style="color:#888">{{ a.key }}</span></td><td>{{ a.date }}</td><td>{{ a.evidence }}</td><td>{{ a.after }}</td>
+        <td><span class="pill{% if a.today == 'No' %} no{% endif %}">{{ a.today }}</span></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="rcsa">3 · Green ratings the evidence contradicts</h2>
+  <p class="section-sub">These would go back to the risk owner with the evidence attached. A person decides the final rating.</p>
+  <div class="panel table-wrap">
+    <table>
+      <thead><tr><th>RCSA</th><th>Process</th><th>Risk</th><th class="num">Loss events</th><th class="num">Net loss</th><th class="num">Red KRI months</th></tr></thead>
+      <tbody>
+      {% for c in contra %}
+        <tr><td>{{ c.rcsa }}</td><td>{{ c.process }}</td><td>{{ c.risk }}</td><td class="num">{{ c.events }}</td><td class="num">{{ c.loss }}</td><td class="num">{{ c.red }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="context">Industry context</h2>
+  <p class="section-sub">Public figures showing this isn't just our problem.</p>
+  <div class="bench">
+    {% for b in benchmarks %}
+    <div class="card">
+      <p class="fig">{{ b.figure }}</p>
+      <p>{{ b.statement }}</p>
+      <a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.source }}</a>
+    </div>
+    {% endfor %}
+  </div>
+
+  <details>
+    <summary>Assumptions and method</summary>
+    <ul>
+      <li>All company data is synthetic, generated with a fixed seed (see data/README.md).</li>
+      <li>Tags used for "after": {{ tag_source }}.</li>
+      <li>Loss appetite €{{ appetite_raw }} per year and the {{ limit }} concentration limit are assumptions.</li>
+      <li>Blind spot rule: a Green-rated risk with at least {{ blind }} net loss in the last {{ window }} days.</li>
+      <li>Recurring cluster rule: at least {{ cl_n }} events under {{ cl_max }} each, for one risk, from two or more departments, in the last {{ window }} days.</li>
+      <li>Systemic early warning: a KRI red {{ red_n }} months in a row, plus an IT change ticket or vendor audit for the same process in the last month. Lead time is counted to that signal's predicted impact date.</li>
+      <li>"Today" uses the current manual tags. They carry no process, so a loss counts towards the RCSA rows of the department that logged it. KRIs and forward signals aren't joined, because no such link exists today.</li>
+      <li>Risk IDs follow the three-level taxonomy in data/risk_taxonomy.csv: Basel event type, then category, then risk (for example 7 → 7.1 → 7.1.3).</li>
+      <li>A Green rating counts as contradicted if it has at least {{ blind }} net loss, at least {{ cl_n }} loss events, or at least {{ red_n }} red KRI months.</li>
+    </ul>
+  </details>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+﻿Event_ID,AI_Risk_ID,AI_Process_ID,Confidence,Reasoning
+EVT-0001,4.2.4,PROC-11,0.8,The incident relates to a failure in proper handling of compliance processes.
+EVT-0002,1.1.2,PROC-02,0.9,The incident involves asset misappropriation while processing refunds.
+EVT-0003,7.1.2,PROC-11,0.9,The incident involves failed mandatory reporting obligations leading to a late submission.
+EVT-0004,2.1.3,PROC-02,0.9,The incident involves external fraud where an unauthorized party accessed the merchant dashboard to change payout details.
+EVT-0005,4.4.5,PROC-10,0.8,Access was improperly given to maintain confidentiality.
+EVT-0006,7.1.3,PROC-02,1,The incident involves accounting errors related to late payouts.
+EVT-0007,6.1.1,PROC-05,0.9,The incident involves a disruption in infrastructure availability due to unannounced vendor maintenance.
+EVT-0008,7.1.3,PROC-02,0.9,The incident involves delays in payouts due to issues in the execution process.
+EVT-0009,7.1.3,PROC-08,0.9,The incident relates to accounting and reconciliation errors in financial records.
+EVT-0010,7.1.3,PROC-02,0.9,The incident resulted from an accounting or reconciliation error during payment processing.
+EVT-0011,6.1.1,PROC-04,0.9,The incident relates to a failure in transaction monitoring due to system issues after release.
+EVT-0012,2.1.3,PROC-02,0.9,The incident involves an external fraud via account takeover affecting the payment processing.
+EVT-0013,6.1.1,PROC-02,1,The incident caused a disruption in payment processing due to API availability issues.
+EVT-0014,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity.
+EVT-0015,6.2.4,PROC-06,0.9,Contractor access misuse due to lack of timely revocation of privileges.
+EVT-0016,4.1.1,PROC-09,0.9,This incident involves a risk of data breaches due to mishandling customer data.
+EVT-0017,6.1.1,PROC-02,0.9,The incident directly affects service availability for payment processing.
+EVT-0018,6.1.1,PROC-05,0.9,The incident directly relates to infrastructure availability and continuity.
+EVT-0019,4.1.1,PROC-09,0.9,The incident involves a potential data breach due to unauthorized sharing of sensitive information.
+EVT-0020,4.1.1,PROC-09,0.9,The incident involves a risk of data breaches due to unauthorized access to personal data.
+EVT-0021,6.1.1,PROC-05,0.9,The incident relates to service continuity in the cloud infrastructure.
+EVT-0022,4.5.1,PROC-01,0.9,Incident relates to failures in AML monitoring during onboarding.
+EVT-0023,2.1.3,PROC-12,0.9,This incident involves external fraud where customer credentials were compromised and misused.
+EVT-0024,6.1.1,PROC-05,0.8,The incident relates to unannounced maintenance affecting cloud infrastructure availability.
+EVT-0025,7.1.3,PROC-08,0.9,The incident relates to accounting and reconciliation errors.
+EVT-0026,1.1.2,PROC-02,1,The incident involves embezzlement of funds from a merchant refund.
+EVT-0027,2.1.3,PROC-06,0.9,The incident involves external fraud through account takeover affecting identity access management.
+EVT-0028,7.1.2,PROC-11,0.9,The incident relates to failed mandatory reporting obligations in finance.
+EVT-0029,7.1.3,PROC-08,0.9,The incident involves an accounting error related to reconciliation.
+EVT-0030,7.1.3,PROC-08,0.9,The incident relates to accounting and settlement errors during reconciliation.
+EVT-0031,7.1.3,PROC-08,0.9,This incident relates to errors in accounting and reconciliation processes.
+EVT-0032,4.1.1,PROC-09,0.9,The incident involves a risk of data breach due to sharing information without proper verification.
+EVT-0033,7.1.3,PROC-02,1,The incident involves an accounting error during the payment processing.
+EVT-0034,4.5.1,PROC-01,0.8,The incident relates to missing documentation during the merchant onboarding process.
+EVT-0035,7.3.2,PROC-07,1,The incident involves vendor SLA breaches in the context of KYC vendor management.
+EVT-0036,4.4.1,PROC-11,0.8,This relates to risk of non-conformity with regulations due to a failure in review processes.
+EVT-0037,2.1.3,PROC-12,0.9,Phishing incidents typically involve external fraud targeting customer credentials.
+EVT-0038,1.1.2,PROC-02,1,The incident involves asset misappropriation during payment processing.
+EVT-0039,7.1.1,PROC-03,0.9,The incident involves a data entry or processing error in handling the dispute.
+EVT-0040,6.2.4,PROC-06,0.9,The incident relates to misuse of access privileges by an ex-employee in the identity and access management process.
+EVT-0041,6.2.4,PROC-06,0.9,The incident involves misuse of privileges related to access rights in the identity and access management process.
+EVT-0042,6.2.4,PROC-06,0.9,The incident relates to incorrect access rights assigned to an employee.
+EVT-0043,6.2.4,PROC-06,0.9,The incident relates to improper access rights after a departmental transfer.
+EVT-0044,2.1.1,PROC-12,0.9,This incident relates to card fraud detection and prevention.
+EVT-0045,7.1.2,PROC-03,0.9,The incident relates to a process error in handling disputes.
+EVT-0046,7.1.3,PROC-02,0.8,The incident relates to accounting and settlement errors due to a system issue during payout processing.
+EVT-0047,6.2.4,PROC-06,0.9,Misuse of privileges due to shared service account password.
+EVT-0048,7.1.3,PROC-02,0.9,The incident involves accounting and settlement errors due to duplicate payouts.
+EVT-0049,2.1.1,PROC-12,0.9,The incident involves card fraud through a testing attack on authorization.
+EVT-0050,7.1.3,PROC-02,0.9,The incident involves an accounting error due to a retry job resulting in a double payout.
+EVT-0051,7.1.3,PROC-08,0.9,The incident involves accounting and reconciliation errors related to a double payment.
+EVT-0052,6.2.4,PROC-06,0.9,The incident relates to misuse of privileges due to failure in access management.
+EVT-0053,4.1.1,PROC-09,0.9,Customer data was mishandled during communication.
+EVT-0054,2.1.1,PROC-12,0.9,The incident involves external fraud through card testing.
+EVT-0055,7.1.3,PROC-08,0.9,The incident is related to accounting and settlement errors due to double payouts.
+EVT-0056,7.1.3,PROC-02,0.9,The incident involves accounting errors resulting in double payouts within the payment processing.
+EVT-0057,7.1.3,PROC-02,0.9,The incident relates to errors in accounting or settlement processes due to a system restart.
+EVT-0058,7.1.3,PROC-02,0.9,The late delivery of files caused errors in accounting and settlement processes.
+EVT-0059,7.1.2,PROC-03,0.9,The incident relates to errors in document handling during the chargeback process.
+EVT-0060,7.1.3,PROC-02,1,The incident involves an accounting error related to duplicate payouts during payment processing.
+EVT-0061,7.1.3,PROC-08,0.9,The incident relates to accounting errors in reconciliation.
+EVT-0062,7.1.3,PROC-02,1,The incident is directly related to accounting and settlement errors in payment processing.
+EVT-0063,4.2.1,PROC-01,0.9,The incident involves missing client permissions related to onboarding.
+EVT-0064,6.1.1,PROC-04,0.9,The incident relates to a failure in transaction monitoring which affects alert generation.
+EVT-0065,1.1.2,PROC-02,1,The incident involves asset misappropriation during payment processing.
+EVT-0066,6.2.4,PROC-06,0.9,The incident involves misuse of privileges related to account management.
+EVT-0067,7.1.2,PROC-03,1,The incident relates to a failure in handling chargebacks effectively.
+EVT-0068,6.1.1,PROC-04,0.9,The disabled monitoring rule led to failure in transaction monitoring.
+EVT-0069,6.2.4,PROC-06,1,Sharing service account passwords indicates misuse of privileges in identity and access management.
+EVT-0070,7.2.2,PROC-03,0.8,The incident involves unapproved access to dispute resolution processes leading to a mistaken acceptance.
+EVT-0071,2.1.1,PROC-12,0.9,The incident involves fraud attempts related to card transactions.
+EVT-0072,7.1.2,PROC-11,0.9,"The incident involves a failure to meet mandatory reporting obligations, indicating a process error in regulatory reporting."
+EVT-0073,4.5.1,PROC-01,0.9,The incident indicates a failure in AML monitoring during customer onboarding.
+EVT-0074,7.1.2,PROC-11,0.8,The incident relates to failed reporting obligations associated with regulatory requirements.
+EVT-0075,7.1.3,PROC-02,0.9,The incident involves accounting and settlement errors due to duplicate payouts.
+EVT-0076,6.2.4,PROC-06,0.9,The incident involves misuse of privileges through excessive access rights after the employee's departure.
+EVT-0077,6.1.1,PROC-05,0.9,The incident relates to availability and continuity issues of infrastructure affecting the core service.
+EVT-0078,6.2.4,PROC-06,0.9,This incident involves misuse of privileges due to improper access management.
+EVT-0079,7.1.3,PROC-02,1,The incident involves accounting errors due to the re-release of duplicate payouts.
+EVT-0080,4.5.1,PROC-01,0.9,The incident relates to failures in AML monitoring during the client onboarding process.
+EVT-0081,4.5.1,PROC-01,0.9,The incident involves a failure in AML monitoring during the merchant onboarding process.
+EVT-0082,6.1.1,PROC-05,1,The incident involves a service availability issue in the core cloud infrastructure affecting card processing.
+EVT-0083,7.1.2,PROC-11,0.9,Failure to file mandatory reporting obligations led to the incident.
+EVT-0084,7.1.2,PROC-03,0.8,The incident relates to a potential error in processing representments during disputes.
+EVT-0085,4.5.2,PROC-01,0.9,The incident relates to failures in customer misconduct prevention during the merchant onboarding process.
+EVT-0086,2.1.3,PROC-12,0.9,Phishing resulting in unauthorized access to customer accounts aligns with external fraud and fraud prevention processes.
+EVT-0087,7.1.3,PROC-02,0.9,The incident involves accounting errors related to duplicate payouts.
+EVT-0088,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity.
+EVT-0089,7.1.3,PROC-02,1,The incident involves accounting and settlement errors due to duplicate payouts.
+EVT-0090,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity due to a known bug.
+EVT-0091,7.1.3,PROC-02,0.9,The incident involves errors related to payouts and could lead to accounting discrepancies.
+EVT-0092,6.2.4,PROC-06,0.9,This incident involves misuse of privileges due to retained access after a team transfer.
+EVT-0093,6.1.2,PROC-05,0.9,The postponement of the patch affects infrastructure availability and continuity.
+EVT-0094,7.2.1,PROC-03,0.8,The incident relates to missing or incomplete client permissions in the dispute process.
+EVT-0095,7.1.3,PROC-02,0.9,Duplicates in payouts indicate issues with accounting and settlement processes.
+EVT-0096,7.2.1,PROC-03,0.9,The mistake in accepting the dispute relates to missing or incomplete client permissions or disclaimers.
+EVT-0097,7.1.3,PROC-02,0.9,The incident involves accounting and settlement errors related to payouts.
+EVT-0098,7.1.3,PROC-02,1,The incident involves accounting errors due to duplicate payouts.
+EVT-0099,6.2.4,PROC-06,0.9,The incident relates to misuse of privileges due to lack of proper access management.
+EVT-0100,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity.
+EVT-0101,7.1.3,PROC-08,0.9,The incident relates to accounting and reconciliation errors.
+EVT-0102,7.1.3,PROC-02,1,The incident involves accounting errors due to duplicate payouts.
+EVT-0103,4.1.1,PROC-09,0.9,Sharing sensitive information with unverified individuals poses a data breach risk.
+EVT-0104,4.4.5,PROC-06,0.8,Conflict of roles indicates improper positioning of employees in access management.
+EVT-0105,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity.
+EVT-0106,2.1.3,PROC-12,0.9,The incident involves a fraudster taking over an account and changing sensitive payment details.
+EVT-0107,7.1.3,PROC-02,1,The incident is related to errors in accounting and settlement processes leading to late payouts.
+EVT-0108,6.2.4,PROC-06,0.9,The incident relates to misuse of privileges in access management.
+EVT-0109,4.4.5,PROC-06,0.9,The incident involves improper positioning of employees which relates to identity and access management.
+EVT-0110,6.2.4,PROC-06,0.9,The incident relates to misuse of privileges due to improper access management during an employee transfer.
+EVT-0111,2.1.3,PROC-12,0.9,The incident involves external fraud through phishing resulting in the unauthorized use of customer credentials.
+EVT-0112,2.1.3,PROC-06,0.9,The incident involves identity theft and unauthorized access to account information.
+EVT-0113,7.1.3,PROC-02,0.9,The incident involves errors in accounting and settlement processes due to a malfunction.
+EVT-0114,3.1.1,PROC-10,0.8,The incident relates to unfair treatment of employees regarding access to necessary tools.
+EVT-0115,7.2.1,PROC-03,0.9,The incident involves missing or incomplete client permissions leading to a dispute being accepted.
+EVT-0116,6.2.4,PROC-06,0.9,This incident involves misuse of privileges due to insufficient access management during the employee transfer.
+EVT-0117,6.1.1,PROC-06,0.9,The incident relates to access management issues following a role change.
+EVT-0118,6.2.4,PROC-06,0.9,The incident relates to misuse of access rights following a team transfer.
+EVT-0119,6.2.4,PROC-06,0.9,The incident involves unauthorized access due to a former employee's privileges.
+EVT-0120,7.1.2,PROC-11,1,The report's late submission indicates a failure in mandatory reporting obligations.
+EVT-0121,7.2.2,PROC-07,0.9,The incident indicates a breach of proper access controls in vendor management.
+EVT-0122,2.1.1,PROC-12,0.9,The incident involves unauthorized card transactions indicating a potential card fraud risk.
+EVT-0123,6.2.4,PROC-06,1,The incident relates to misuse of privileges due to failure in access management.
+EVT-0124,6.1.2,PROC-05,0.9,The incident relates to IT system infrastructure availability and continuity.
+EVT-0125,6.1.2,PROC-05,0.9,The incident relates to infrastructure availability and continuity.

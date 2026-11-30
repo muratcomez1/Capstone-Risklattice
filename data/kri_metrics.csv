@@ -1,0 +1,121 @@
+KRI_ID,Month,Department,Process_ID,Risk_ID,KRI_Name,Current_Value,Threshold_Green,Threshold_Red,Status
+KRI-01,2025-12,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.0,3,6,Green
+KRI-01,2026-01,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.4,3,6,Green
+KRI-01,2026-02,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.3,3,6,Green
+KRI-01,2026-03,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.3,3,6,Green
+KRI-01,2026-04,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.1,3,6,Green
+KRI-01,2026-05,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.8,3,6,Green
+KRI-01,2026-06,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,4.2,3,6,Amber
+KRI-01,2026-07,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,4.6,3,6,Amber
+KRI-01,2026-08,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,1.9,3,6,Green
+KRI-01,2026-09,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,3.8,3,6,Amber
+KRI-01,2026-10,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,5.1,3,6,Amber
+KRI-01,2026-11,Operations,PROC-02,7.1.3,Payment exceptions per 10k payouts,4.6,3,6,Amber
+KRI-02,2025-12,IT,PROC-05,6.1.2,Critical patch backlog (days),11.3,14,30,Green
+KRI-02,2026-01,IT,PROC-05,6.1.2,Critical patch backlog (days),6.9,14,30,Green
+KRI-02,2026-02,IT,PROC-05,6.1.2,Critical patch backlog (days),12.0,14,30,Green
+KRI-02,2026-03,IT,PROC-05,6.1.2,Critical patch backlog (days),7.1,14,30,Green
+KRI-02,2026-04,IT,PROC-05,6.1.2,Critical patch backlog (days),11.2,14,30,Green
+KRI-02,2026-05,IT,PROC-05,6.1.2,Critical patch backlog (days),12.1,14,30,Green
+KRI-02,2026-06,IT,PROC-05,6.1.2,Critical patch backlog (days),23.0,14,30,Amber
+KRI-02,2026-07,IT,PROC-05,6.1.2,Critical patch backlog (days),20.1,14,30,Amber
+KRI-02,2026-08,IT,PROC-05,6.1.2,Critical patch backlog (days),26.7,14,30,Amber
+KRI-02,2026-09,IT,PROC-05,6.1.2,Critical patch backlog (days),34,14,30,Red
+KRI-02,2026-10,IT,PROC-05,6.1.2,Critical patch backlog (days),41,14,30,Red
+KRI-02,2026-11,IT,PROC-05,6.1.2,Critical patch backlog (days),52,14,30,Red
+KRI-03,2025-12,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),49.4,60,180,Green
+KRI-03,2026-01,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),40.9,60,180,Green
+KRI-03,2026-02,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),125.2,60,180,Amber
+KRI-03,2026-03,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),35.8,60,180,Green
+KRI-03,2026-04,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),49.5,60,180,Green
+KRI-03,2026-05,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),49.3,60,180,Green
+KRI-03,2026-06,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),49.4,60,180,Green
+KRI-03,2026-07,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),34.2,60,180,Green
+KRI-03,2026-08,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),56.1,60,180,Green
+KRI-03,2026-09,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),27.5,60,180,Green
+KRI-03,2026-10,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),76.9,60,180,Amber
+KRI-03,2026-11,IT,PROC-05,6.1.2,Unplanned downtime (minutes per month),144.2,60,180,Amber
+KRI-04,2025-12,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),0.8,2,6,Green
+KRI-04,2026-01,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),0.9,2,6,Green
+KRI-04,2026-02,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),1.1,2,6,Green
+KRI-04,2026-03,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),0.9,2,6,Green
+KRI-04,2026-04,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),5.4,2,6,Amber
+KRI-04,2026-05,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),0.6,2,6,Green
+KRI-04,2026-06,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),1.5,2,6,Green
+KRI-04,2026-07,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),4.4,2,6,Amber
+KRI-04,2026-08,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),1.5,2,6,Green
+KRI-04,2026-09,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),2.8,2,6,Amber
+KRI-04,2026-10,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),3.8,2,6,Amber
+KRI-04,2026-11,IT,PROC-06,6.2.4,Leaver accounts active > 24h (count),4.5,2,6,Amber
+KRI-05,2025-12,IT,PROC-06,6.2.4,Access recertifications overdue (%),2.7,5,15,Green
+KRI-05,2026-01,IT,PROC-06,6.2.4,Access recertifications overdue (%),4.4,5,15,Green
+KRI-05,2026-02,IT,PROC-06,6.2.4,Access recertifications overdue (%),4.6,5,15,Green
+KRI-05,2026-03,IT,PROC-06,6.2.4,Access recertifications overdue (%),3.0,5,15,Green
+KRI-05,2026-04,IT,PROC-06,6.2.4,Access recertifications overdue (%),4.6,5,15,Green
+KRI-05,2026-05,IT,PROC-06,6.2.4,Access recertifications overdue (%),3.5,5,15,Green
+KRI-05,2026-06,IT,PROC-06,6.2.4,Access recertifications overdue (%),6.3,5,15,Amber
+KRI-05,2026-07,IT,PROC-06,6.2.4,Access recertifications overdue (%),13.5,5,15,Amber
+KRI-05,2026-08,IT,PROC-06,6.2.4,Access recertifications overdue (%),12.9,5,15,Amber
+KRI-05,2026-09,IT,PROC-06,6.2.4,Access recertifications overdue (%),7.5,5,15,Amber
+KRI-05,2026-10,IT,PROC-06,6.2.4,Access recertifications overdue (%),11.2,5,15,Amber
+KRI-05,2026-11,IT,PROC-06,6.2.4,Access recertifications overdue (%),9.9,5,15,Amber
+KRI-06,2025-12,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),6.7,5,10,Amber
+KRI-06,2026-01,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),6.2,5,10,Amber
+KRI-06,2026-02,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),1.7,5,10,Green
+KRI-06,2026-03,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),11.6,5,10,Red
+KRI-06,2026-04,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),6.6,5,10,Amber
+KRI-06,2026-05,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),3.6,5,10,Green
+KRI-06,2026-06,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),3.0,5,10,Green
+KRI-06,2026-07,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),6.5,5,10,Amber
+KRI-06,2026-08,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),4.4,5,10,Green
+KRI-06,2026-09,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),3.9,5,10,Green
+KRI-06,2026-10,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),6.2,5,10,Amber
+KRI-06,2026-11,Compliance,PROC-01,4.5.1,KYB files open > 30 days (%),3.6,5,10,Green
+KRI-07,2025-12,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),411.3,100,300,Red
+KRI-07,2026-01,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),354.3,100,300,Red
+KRI-07,2026-02,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),450.3,100,300,Red
+KRI-07,2026-03,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),404.4,100,300,Red
+KRI-07,2026-04,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),156.5,100,300,Amber
+KRI-07,2026-05,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),182.9,100,300,Amber
+KRI-07,2026-06,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),134.0,100,300,Amber
+KRI-07,2026-07,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),32.0,100,300,Green
+KRI-07,2026-08,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),56.9,100,300,Green
+KRI-07,2026-09,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),66.1,100,300,Green
+KRI-07,2026-10,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),58.7,100,300,Green
+KRI-07,2026-11,Compliance,PROC-04,4.5.2,AML alerts older than 30 days (count),70.5,100,300,Green
+KRI-08,2025-12,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),1.7,1,4,Amber
+KRI-08,2026-01,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),1.7,1,4,Amber
+KRI-08,2026-02,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),1.8,1,4,Amber
+KRI-08,2026-03,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),3.1,1,4,Amber
+KRI-08,2026-04,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),2.3,1,4,Amber
+KRI-08,2026-05,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),3.7,1,4,Amber
+KRI-08,2026-06,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),2.9,1,4,Amber
+KRI-08,2026-07,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),2.4,1,4,Amber
+KRI-08,2026-08,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),1.3,1,4,Amber
+KRI-08,2026-09,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),1.5,1,4,Amber
+KRI-08,2026-10,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),3.1,1,4,Amber
+KRI-08,2026-11,Procurement,PROC-07,7.3.1,Critical vendors without tested exit plan (count),3.7,1,4,Amber
+KRI-09,2025-12,Risk,PROC-12,2.1.1,Card fraud rate (basis points),4.0,6,10,Green
+KRI-09,2026-01,Risk,PROC-12,2.1.1,Card fraud rate (basis points),8.1,6,10,Amber
+KRI-09,2026-02,Risk,PROC-12,2.1.1,Card fraud rate (basis points),2.7,6,10,Green
+KRI-09,2026-03,Risk,PROC-12,2.1.1,Card fraud rate (basis points),5.0,6,10,Green
+KRI-09,2026-04,Risk,PROC-12,2.1.1,Card fraud rate (basis points),9.2,6,10,Amber
+KRI-09,2026-05,Risk,PROC-12,2.1.1,Card fraud rate (basis points),6.9,6,10,Amber
+KRI-09,2026-06,Risk,PROC-12,2.1.1,Card fraud rate (basis points),14.9,6,10,Red
+KRI-09,2026-07,Risk,PROC-12,2.1.1,Card fraud rate (basis points),7.0,6,10,Amber
+KRI-09,2026-08,Risk,PROC-12,2.1.1,Card fraud rate (basis points),3.9,6,10,Green
+KRI-09,2026-09,Risk,PROC-12,2.1.1,Card fraud rate (basis points),6.8,6,10,Amber
+KRI-09,2026-10,Risk,PROC-12,2.1.1,Card fraud rate (basis points),5.0,6,10,Green
+KRI-09,2026-11,Risk,PROC-12,2.1.1,Card fraud rate (basis points),2.1,6,10,Green
+KRI-10,2025-12,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",3.8,5,9,Green
+KRI-10,2026-01,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",3.5,5,9,Green
+KRI-10,2026-02,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",3.7,5,9,Green
+KRI-10,2026-03,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",2.6,5,9,Green
+KRI-10,2026-04,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",4.6,5,9,Green
+KRI-10,2026-05,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",1.8,5,9,Green
+KRI-10,2026-06,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",3.7,5,9,Green
+KRI-10,2026-07,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",5.5,5,9,Amber
+KRI-10,2026-08,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",6.2,5,9,Amber
+KRI-10,2026-09,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",1.9,5,9,Green
+KRI-10,2026-10,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",4.4,5,9,Green
+KRI-10,2026-11,Operations,PROC-03,7.1.1,"Chargebacks per 1,000 transactions",4.6,5,9,Green

@@ -1,0 +1,41 @@
+Signal_ID,Date,Source_Type,Process_ID,Signal_Summary,Predicted_Impact_Horizon
+SIG-001,2026-06-26,Vendor_Audit,PROC-03,"Annual vendor review for Chargebacks & Disputes completed, no major findings.",90_Days
+SIG-002,2026-06-30,IT_Change_Ticket,PROC-02,Release of minor UI changes for Payment Processing & Payouts.,90_Days
+SIG-003,2026-07-03,IT_Change_Ticket,PROC-02,Routine OS patching wave for Payment Processing & Payouts systems planned.,90_Days
+SIG-004,2026-07-14,Vendor_Audit,PROC-06,"Annual vendor review for Identity & Access Management completed, no major findings.",30_Days
+SIG-005,2026-07-15,Vendor_Audit,PROC-12,Vendor questionnaire for Fraud Prevention returned late.,30_Days
+SIG-006,2026-07-19,Regulatory_Change,PROC-09,Minor guidance update affecting Customer Support documentation.,30_Days
+SIG-007,2026-07-29,IT_Change_Ticket,PROC-02,Certificate renewal for Payment Processing & Payouts services scheduled.,90_Days
+SIG-008,2026-07-31,IT_Change_Ticket,PROC-02,Release of minor UI changes for Payment Processing & Payouts.,30_Days
+SIG-009,2026-08-02,Vendor_Audit,PROC-08,"Annual vendor review for Reconciliation & Safeguarding completed, no major findings.",90_Days
+SIG-010,2026-08-04,Customer_Complaint_Spike,PROC-07,Slight increase in complaints about Vendor & Outsourcing Management response times.,90_Days
+SIG-011,2026-08-10,IT_Change_Ticket,PROC-07,Database index maintenance for Vendor & Outsourcing Management.,90_Days
+SIG-012,2026-08-12,IT_Change_Ticket,PROC-12,Fraud rule engine upgrade planned; rules to be re-imported manually.,30_Days
+SIG-013,2026-08-15,Customer_Complaint_Spike,PROC-04,Complaint volume for Transaction Monitoring (AML) back to normal after short spike.,30_Days
+SIG-014,2026-08-25,Customer_Complaint_Spike,PROC-10,Complaint volume for HR Joiner / Mover / Leaver back to normal after short spike.,30_Days
+SIG-015,2026-09-06,Vendor_Audit,PROC-03,"Annual vendor review for Chargebacks & Disputes completed, no major findings.",90_Days
+SIG-016,2026-09-09,Regulatory_Change,PROC-10,Minor guidance update affecting HR Joiner / Mover / Leaver documentation.,30_Days
+SIG-017,2026-09-15,Regulatory_Change,PROC-11,Supervisor announces thematic review of ICT incident reporting quality for payment institutions next year.,90_Days
+SIG-018,2026-09-18,Regulatory_Change,PROC-09,Minor guidance update affecting Customer Support documentation.,90_Days
+SIG-019,2026-09-23,Vendor_Audit,PROC-05,Vendor questionnaire for Core Cloud Infrastructure returned late.,90_Days
+SIG-020,2026-09-29,Customer_Complaint_Spike,PROC-11,Slight increase in complaints about Regulatory Reporting response times.,90_Days
+SIG-021,2026-09-30,Regulatory_Change,PROC-04,Internal policy update: AML alert review deadline shortened from 30 to 20 days.,90_Days
+SIG-022,2026-10-02,Regulatory_Change,PROC-07,Updated register of information template must be used for the next annual submission.,90_Days
+SIG-023,2026-10-06,Regulatory_Change,PROC-11,Consultation paper relevant to Regulatory Reporting published; impact assessment pending.,90_Days
+SIG-024,2026-10-10,IT_Change_Ticket,PROC-10,Certificate renewal for HR Joiner / Mover / Leaver services scheduled.,90_Days
+SIG-025,2026-10-13,Vendor_Audit,PROC-07,"Annual vendor review for Vendor & Outsourcing Management completed, no major findings.",30_Days
+SIG-026,2026-10-15,Customer_Complaint_Spike,PROC-05,Slight increase in complaints about Core Cloud Infrastructure response times.,30_Days
+SIG-027,2026-10-16,Vendor_Audit,PROC-09,Vendor questionnaire for Customer Support returned late.,90_Days
+SIG-028,2026-10-20,Vendor_Audit,PROC-07,KYC vendor SOC 2 report shows two exceptions in change management.,90_Days
+SIG-029,2026-10-28,IT_Change_Ticket,PROC-10,New HR system go-live planned in February. Role mapping to the IAM tool not defined yet.,90_Days
+SIG-030,2026-10-28,Customer_Complaint_Spike,PROC-09,Complaint volume for Customer Support back to normal after short spike.,90_Days
+SIG-031,2026-11-01,IT_Change_Ticket,PROC-08,Certificate renewal for Reconciliation & Safeguarding services scheduled.,30_Days
+SIG-032,2026-11-03,Customer_Complaint_Spike,PROC-09,Complaints about slow account-change verification up 40%.,30_Days
+SIG-033,2026-11-05,IT_Change_Ticket,PROC-02,Payout engine retry logic to be changed to auto-retry on timeout. No idempotency check in scope.,30_Days
+SIG-034,2026-11-07,IT_Change_Ticket,PROC-12,Release of minor UI changes for Fraud Prevention.,90_Days
+SIG-035,2026-11-10,Vendor_Audit,PROC-05,Cloud vendor audit report: customer-side patching of managed nodes flagged as overdue on 6 hosts.,30_Days
+SIG-036,2026-11-12,Vendor_Audit,PROC-06,External IT audit planning memo: access recertification and leaver process in scope for Q1.,90_Days
+SIG-037,2026-11-18,Customer_Complaint_Spike,PROC-02,Complaints mentioning 'paid twice' or 'double settlement' up 3x week on week.,30_Days
+SIG-038,2026-11-19,Customer_Complaint_Spike,PROC-07,Slight increase in complaints about Vendor & Outsourcing Management response times.,90_Days
+SIG-039,2026-11-24,IT_Change_Ticket,PROC-05,"Cloud vendor deprecates ledger API v1 on 24 Dec. Migration of core ledger integration to v2 scheduled for 22 Dec, during the peak payout period.",30_Days
+SIG-040,2026-11-24,Regulatory_Change,PROC-04,Minor guidance update affecting Transaction Monitoring (AML) documentation.,90_Days

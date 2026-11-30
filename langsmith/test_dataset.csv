@@ -1,0 +1,11 @@
+Event_ID,Department,Incident,Expected_Risk_ID,Expected_Process_ID,Scenario
+EVT-0046,Operations,"payout engine restart caused re-send of yesterday's file, 35 items",7.1.3,PROC-02,case1_greenwashing
+EVT-0048,Operations,"Payout batch retried after timeout, 36 merchant payouts sent twice. Recovery requested.",7.1.3,PROC-02,case1_greenwashing
+EVT-0050,Operations,"Retry job ran on already-settled batch -> double payout, recall in progress",7.1.3,PROC-02,case1_greenwashing
+EVT-0005,HR,"intern given access to salary sheet by mistake, removed same day",6.2.4,PROC-10,case2_access_cluster
+EVT-0015,IT,contractor access still active 2 weeks after contract end,6.2.4,PROC-06,case2_access_cluster
+EVT-0040,Finance,ex-employee account could still approve payments in ERP (not used),6.2.4,PROC-08,case2_access_cluster
+EVT-0077,IT,"Latency spike on core ledger API 18 min, unpatched node suspected",6.1.2,PROC-05,case3_systemic_support
+EVT-0001,Compliance,"alert closed without review, found in QA",4.5.2,PROC-04,background
+EVT-0002,Finance,employee redirected a merchant refund to own account,1.1.2,PROC-08,background
+EVT-0003,Finance,fraud statistics report submitted late,7.1.2,PROC-11,background

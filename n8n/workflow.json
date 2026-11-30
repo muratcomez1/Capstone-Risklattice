@@ -1,0 +1,261 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Loss Events Intake",
+        "formDescription": "Upload the loss events export (CSV). The AI tags each event with a risk and process for review.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "loss_events",
+              "fieldType": "file"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.6,
+      "position": [
+        0,
+        0
+      ],
+      "id": "2985755a-c2a6-40b5-8563-43f14485ddb9",
+      "name": "On form submission",
+      "webhookId": "1c160abd-931d-4049-949f-3b3ea7200c34"
+    },
+    {
+      "parameters": {
+        "binaryPropertyName": "loss_events",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "c373b50a-3e40-436a-9a82-f72282a49a06",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "maxItems": 200
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "afafdc52-a046-4c8c-9661-27a4cb78b56d",
+      "name": "Limit"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4o-mini",
+          "mode": "list",
+          "cachedResultName": "GPT-4O-MINI"
+        },
+        "responses": {
+          "values": [
+            {
+              "role": "system",
+              "content": "=You classify operational risk incidents for a payment services fintech.\nMap each incident to exactly ONE risk (Level 3 ID) and ONE process from the lists below.\nThe risk taxonomy has three levels: Basel event type (1-7) > category (e.g. 7.1) > risk (e.g. 7.1.3).\n \nRISKS\n1 Internal Fraud\n  1.1.1 Bribery & Corruption Risks\n  1.1.2 Asset Misappropriation / Embezzlement\n  1.1.3 Other Internal Fraud (unauthorized trading, intentional misreporting)\n2 External Fraud\n  2.1.1 Card Fraud\n  2.1.2 Transaction Related Fraud\n  2.1.3 Other External Fraud (document forgery, identity theft, impersonation, account takeover)\n3 Employment Practices & Workplace Safety\n  3.1.1 Unfair Treatment of Employees\n  3.1.2 Health & Workplace Safety Malpractices\n  3.1.3 Compensation, Benefit & Termination Disputes\n4 Clients, Products, Business Practices & Compliance\n  4.1.1 Risk of Data Breaches\n  4.1.2 Violation of GDPR Rights & Data Protection Provisions\n  4.2.1 Failure on Transparency\n  4.2.2 Failure on Adequacy\n  4.2.3 Failure on Fair Treatment\n  4.2.4 Customer Complaints Not Properly Handled\n  4.3.1 A Change in Laws and Regulations\n  4.4.1 Risk of Non-Conformity with Laws / Regulations\n  4.4.2 Invalidity and Incompleteness of Contractual Clauses\n  4.4.3 Violation of Independence of Control Functions\n  4.4.4 Failures in Mandatory Training Obligations\n  4.4.5 Improper Positioning of Employees\n  4.5.1 Failures in AML / AFC Monitoring during Customer KYC (merchant onboarding checks)\n  4.5.2 Failures in Customer Misconduct Prevention (sanctions screening, transaction monitoring, prohibited business)\n  4.6.1 Inappropriate Selection, Implementation, or Use of a Model\n5 Damage to Physical Assets\n  5.1.1 Business Continuity - Damage to Physical Assets\n6 Business Disruption, IT Systems & Cyber Security\n  6.1.1 API (Service) Availability & Continuity\n  6.1.2 Infrastructure Availability & Continuity (servers, databases, patching, networks)\n  6.1.3 Assets Availability & Continuity\n  6.2.1 Risk of Assets Compromised via Malicious Code\n  6.2.2 Risk of Information Leakage or Exposure\n  6.2.3 Denial of Service Attacks\n  6.2.4 Misuse of Privileges (wrong, excessive or orphaned access rights)\n7 Execution, Delivery & Process Management\n  7.1.1 Data Entry, Maintenance & Loading Errors\n  7.1.2 Failed Mandatory Reporting Obligations (regulatory / financial reporting)\n  7.1.3 Accounting, Reconciliation & Settlement Errors (incl. duplicate or late payouts)\n  7.2.1 Missing or Incomplete Client Permissions / Disclaimers\n  7.2.2 Unapproved Access Given to Accounts / Incorrect Client Records\n  7.3.1 Outsourcing & Third-Party Vendor Failures\n  7.3.2 Vendor Disputes & SLA Breaches\n \nPROCESSES\nPROC-01 Merchant Onboarding | PROC-02 Payment Processing & Payouts | PROC-03 Chargebacks & Disputes\nPROC-04 Transaction Monitoring (AML) | PROC-05 Core Cloud Infrastructure | PROC-06 Identity & Access Management\nPROC-07 Vendor & Outsourcing Management | PROC-08 Reconciliation & Safeguarding | PROC-09 Customer Support\nPROC-10 HR Joiner/Mover/Leaver | PROC-11 Regulatory Reporting | PROC-12 Fraud Prevention\n \nRules:\n- Classify by root cause, not by the department that logged the incident.\n- Use only the Level 3 IDs listed above. Never invent IDs.\n- If you are unsure, give a lower confidence.\n \nAnswer only with JSON:\n{\"risk_id\": \"X.X.X\", \"process_id\": \"PROC-XX\", \"confidence\": 0.0 to 1.0, \"reasoning\": \"one short sentence\"}\n "
+            },
+            {
+              "content": "=Department: {{ $json.Department }}\nIncident: {{ $json.Raw_Incident_Description }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "textFormat": {
+            "textOptions": {
+              "type": "json_object"
+            }
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.3,
+      "position": [
+        672,
+        0
+      ],
+      "id": "923a8f91-29bb-4829-adaa-c8f3ee5d554e",
+      "name": "Message a model",
+      "credentials": {
+        "openAiApi": {
+          "id": "g4RB9Ev3STWThqsV",
+          "name": "OpenAI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// One clean row per event: the Event_ID from the input + the AI's answer\nconst source = $('Extract from File').all();   // same order as the AI answers\n\nreturn $input.all().map((item, i) => {\n  let answer = item.json.output?.[0]?.content?.[0]?.text ?? {};\n  if (typeof answer === 'string') {\n    try { answer = JSON.parse(answer); } catch (e) { answer = {}; }\n  }\n  return {\n    json: {\n      Event_ID: source[i].json.Event_ID,\n      AI_Risk_ID: answer.risk_id ?? 'UNKNOWN',\n      AI_Process_ID: answer.process_id ?? 'UNKNOWN',\n      Confidence: Number(answer.confidence ?? 0),\n      Reasoning: answer.reasoning ?? '',\n    },\n  };\n});"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "f7c385d5-901c-4eec-accf-b717a262b9fe",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "d49cf0b5-6730-4da3-9965-0a1cc844c9dd",
+              "leftValue": "={{ $json.Confidence }}",
+              "rightValue": 0.7,
+              "operator": {
+                "type": "number",
+                "operation": "lt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1264,
+        16
+      ],
+      "id": "d27b1e4d-7e15-4662-b6c0-1ffbc56979d4",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "options": {
+          "fileName": "ai_tagged_events.csv"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        1488,
+        0
+      ],
+      "id": "2579f6ad-e134-43e8-aa7f-023d8775fed6",
+      "name": "Review queue CSV"
+    },
+    {
+      "parameters": {
+        "options": {
+          "fileName": "ai_tagged_events.csv"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        1264,
+        192
+      ],
+      "id": "82436ee5-d6fa-41b1-b17b-5bc8a9f68b2c",
+      "name": "AI tags CSV"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Limit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit": {
+      "main": [
+        [
+          {
+            "node": "Message a model",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Message a model": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "AI tags CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Review queue CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "f7a16715-1677-4ddf-976b-22bcd40c0466",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "id": "Jh6wrcLU8CzkDvyx",
+  "tags": []
+}

@@ -1,0 +1,26 @@
+Risk_ID,share_before,share_after,risk_name,over_limit_after
+7.1.3,0.08372326053772196,0.3290606110486072,"Accounting, Reconciliation & Settlement Errors",True
+6.1.1,0.032586093376525606,0.14883071241974447,API (Service) Availability & Continuity,False
+2.1.1,0.04501938375383537,0.09551305234949356,Card Fraud,False
+2.1.3,0.0556720856833016,0.09114814738762572,Other External Fraud,False
+4.5.1,0.09935106707244706,0.08036342275273811,Failures in AML / AFC Monitoring during Customer KYC,False
+6.1.2,0.023796682108093076,0.07162220039277548,Infrastructure Availability & Continuity,False
+7.1.2,0.03211712090646814,0.045409007362580744,Failed Mandatory Reporting Obligations,False
+4.1.1,0.024624270031875332,0.029770436982321125,Risk of Data Breaches,False
+4.5.2,0.0508607571277909,0.025019454960813526,Failures in Customer Misconduct Prevention,False
+4.4.1,0.0,0.017960511259479218,Risk of Non-Conformity with Laws / Regulations,False
+1.1.2,0.008115470339754434,0.01783734802692087,Asset Misappropriation / Embezzlement,False
+7.3.2,0.015151506369822989,0.015151506369822989,Vendor Disputes & SLA Breaches,False
+7.2.1,0.0,0.012471226032917936,Missing or Incomplete Client Permissions / Disclaimers,False
+7.1.1,0.06041783757986358,0.008078942263946936,"Data Entry, Maintenance & Loading Errors",False
+4.2.1,0.0,0.005657215016701624,Failure on Transparency,False
+6.2.4,0.0,0.0030201280599542885,Misuse of Privileges,False
+4.2.4,0.025019454960813526,0.0026719452565167907,Customer Complaints Not Properly Handled,False
+4.4.5,0.0,0.00041413205703932866,Improper Positioning of Employees,False
+3.1.2,0.014972481538900923,0.0,Health & Workplace Safety Malpractices,False
+2.1.2,0.006387045143347374,0.0,Transaction Related Fraud,False
+3.1.1,0.0001860765297273678,0.0,Unfair Treatment of Employees,False
+6.2.3,0.005491079200817036,0.0,Denial of Service Attacks,False
+7.2.2,0.0,0.0,Unapproved Access Given to Accounts / Incorrect Client Records,False
+7.3.1,0.15020071535965426,0.0,Outsourcing & Third-Party Vendor Failures,False
+Unclassified,0.2663076123792393,0.0,Unclassified,False

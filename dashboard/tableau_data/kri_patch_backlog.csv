@@ -1,0 +1,25 @@
+Month,Series,Value
+2025-12,Critical patch backlog (days),11.3
+2026-01,Critical patch backlog (days),6.9
+2026-02,Critical patch backlog (days),12.0
+2026-03,Critical patch backlog (days),7.1
+2026-04,Critical patch backlog (days),11.2
+2026-05,Critical patch backlog (days),12.1
+2026-06,Critical patch backlog (days),23.0
+2026-07,Critical patch backlog (days),20.1
+2026-08,Critical patch backlog (days),26.7
+2026-09,Critical patch backlog (days),34.0
+2026-10,Critical patch backlog (days),41.0
+2026-11,Critical patch backlog (days),52.0
+2025-12,Red threshold,30.0
+2026-01,Red threshold,30.0
+2026-02,Red threshold,30.0
+2026-03,Red threshold,30.0
+2026-04,Red threshold,30.0
+2026-05,Red threshold,30.0
+2026-06,Red threshold,30.0
+2026-07,Red threshold,30.0
+2026-08,Red threshold,30.0
+2026-09,Red threshold,30.0
+2026-10,Red threshold,30.0
+2026-11,Red threshold,30.0

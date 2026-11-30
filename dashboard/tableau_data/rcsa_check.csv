@@ -1,0 +1,15 @@
+RCSA_row,Evidence,Verdict
+"RCSA-001 Payment Processing & Payouts / 7.1.3 Accounting, Reconciliation & Settlement Errors","23 events, €209K, 0 red KRI months",Contradicted
+RCSA-011 Core Cloud Infrastructure / 6.1.2 Infrastructure Availability & Continuity,"8 events, €52K, 3 red KRI months",Contradicted
+"RCSA-020 Reconciliation & Safeguarding / 7.1.3 Accounting, Reconciliation & Settlement Errors","9 events, €30K, 0 red KRI months",Contradicted
+RCSA-015 Identity & Access Management / 6.2.4 Misuse of Privileges,"19 events, €2K, 0 red KRI months",Contradicted
+"RCSA-003 Payment Processing & Payouts / 7.1.1 Data Entry, Maintenance & Loading Errors","0 events, €0K, 0 red KRI months",Consistent
+RCSA-004 Payment Processing & Payouts / 7.3.1 Outsourcing & Third-Party Vendor Failures,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-008 Merchant Onboarding (KYB) / 7.3.2 Vendor Disputes & SLA Breaches,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-017 HR Joiner / Mover / Leaver / 6.2.4 Misuse of Privileges,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-019 Reconciliation & Safeguarding / 6.2.4 Misuse of Privileges,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-022 Regulatory Reporting / 4.3.1 A Change in Laws and Regulations,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-024 Fraud Prevention / 6.1.1 API (Service) Availability & Continuity,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-026 Customer Support / 2.1.3 Other External Fraud,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-027 Customer Support / 4.2.4 Customer Complaints Not Properly Handled,"0 events, €0K, 0 red KRI months",Consistent
+RCSA-030 Vendor & Outsourcing Management / 6.2.4 Misuse of Privileges,"0 events, €0K, 0 red KRI months",Consistent

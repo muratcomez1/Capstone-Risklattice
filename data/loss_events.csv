@@ -1,0 +1,126 @@
+Event_ID,Date,Department,Raw_Incident_Description,Financial_Loss_EUR,Near_Miss_Flag,Manual_Category_Tag,Mapped_Risk_ID
+EVT-0001,2025-12-12,Compliance,"alert closed without review, found in QA",1936.22,No,fin crime,4.5.2
+EVT-0002,2025-12-20,Finance,employee redirected a merchant refund to own account,3440.51,No,HR,Unclassified
+EVT-0003,2025-12-21,Finance,fraud statistics report submitted late,3761.02,No,finance,7.1.2
+EVT-0004,2025-12-29,Risk,"account takeover on merchant dashboard, payout IBAN changed by fraudster",10928.71,No,fraud,2.1.3
+EVT-0005,2026-01-03,HR,"intern given access to salary sheet by mistake, removed same day",191.05,No,access,Unclassified
+EVT-0006,2026-01-06,Operations,late payout due to cut-off missed,0.00,Yes,payout issue,7.1.3
+EVT-0007,2026-01-07,Procurement,"cloud vendor maintenance not announced, brief disruption",0.00,Yes,supplier,Unclassified
+EVT-0008,2026-01-14,Procurement,"partner bank file delivery late, payouts delayed",27499.59,No,supplier,7.3.1
+EVT-0009,2026-01-18,Finance,ledger vs bank difference after FX revaluation,0.00,Yes,finance,7.1.3
+EVT-0010,2026-01-23,Operations,payout sent to wrong IBAN after manual edit,5597.42,No,ops,7.1.1
+EVT-0011,2026-01-30,Compliance,"monitoring rule disabled after release, 21 days no alerts",8541.89,No,fin crime,4.5.2
+EVT-0012,2026-02-01,Risk,"account takeover on merchant dashboard, payout IBAN changed by fraudster",14228.76,No,Fraud - card,2.1.3
+EVT-0013,2026-02-09,IT,"API gateway down 43 min, merchants could not create payments",16338.79,No,outage,6.1.1
+EVT-0014,2026-02-11,IT,database failover took longer than RTO,10133.96,No,infra,Unclassified
+EVT-0015,2026-02-13,IT,contractor access still active 2 weeks after contract end,238.00,No,access,Unclassified
+EVT-0016,2026-02-20,Customer Support,email with customer data sent to wrong merchant,1448.29,No,support,4.1.1
+EVT-0017,2026-02-22,IT,"API gateway down 99 min, merchants could not create payments",7274.66,No,P1,6.1.1
+EVT-0018,2026-02-26,IT,DNS misconfiguration caused partial outage,16546.77,No,outage,7.1.3
+EVT-0019,2026-03-11,Customer Support,support agent shared transaction list with unverified caller,4516.23,No,GDPR,4.1.1
+EVT-0020,2026-03-15,Customer Support,CSV export with personal data uploaded to public folder,2896.09,No,support,4.1.1
+EVT-0021,2026-03-19,Procurement,"cloud vendor maintenance not announced, brief disruption",36829.77,No,3rd party,7.3.1
+EVT-0022,2026-03-24,Compliance,shell company detected 3 months after onboarding,327.05,No,onboarding,Unclassified
+EVT-0023,2026-03-31,Risk,phishing: customer credentials used to move funds,0.00,Yes,fraud,2.1.2
+EVT-0024,2026-04-07,Procurement,"cloud vendor maintenance not announced, brief disruption",3012.22,No,3rd party,7.3.1
+EVT-0025,2026-04-08,Finance,unmatched items in settlement account older than 5 days,3882.04,No,recon,7.1.3
+EVT-0026,2026-04-10,Finance,employee redirected a merchant refund to own account,5880.86,No,HR,1.1.2
+EVT-0027,2026-04-11,Risk,"account takeover on merchant dashboard, payout IBAN changed by fraudster",9750.01,No,fraud,2.1.3
+EVT-0028,2026-04-11,Finance,fraud statistics report submitted late,0.00,Yes,reg report,7.1.2
+EVT-0029,2026-04-17,Finance,"safeguarding recon break, shortfall covered next day",546.20,No,safeguarding,Unclassified
+EVT-0030,2026-04-18,Finance,ledger vs bank difference after FX revaluation,8570.76,No,accounting,7.1.3
+EVT-0031,2026-05-08,Finance,unmatched items in settlement account older than 5 days,2710.91,No,recon,7.1.3
+EVT-0032,2026-05-08,Customer Support,support agent shared transaction list with unverified caller,3729.16,No,support,Unclassified
+EVT-0033,2026-05-10,Operations,payout sent to wrong IBAN after manual edit,8090.54,No,ops,Unclassified
+EVT-0034,2026-05-12,Compliance,"KYB file missing proof of address, merchant already live",19229.98,No,KYB,4.5.1
+EVT-0035,2026-05-19,Procurement,KYC vendor response times breached SLA for a week,10979.51,No,outsourcing,7.3.2
+EVT-0036,2026-05-19,Compliance,"alert closed without review, found in QA",13015.05,No,TM,4.5.2
+EVT-0037,2026-06-01,Risk,phishing: customer credentials used to move funds,21079.30,No,fraud,Unclassified
+EVT-0038,2026-06-02,Finance,employee redirected a merchant refund to own account,0.00,Yes,other,Unclassified
+EVT-0039,2026-06-03,Operations,dispute accepted by mistake though merchant had evidence,5854.39,No,disputes,7.1.1
+EVT-0040,2026-06-07,Finance,ex-employee account could still approve payments in ERP (not used),0.00,Yes,audit finding,Unclassified
+EVT-0041,2026-06-12,Finance,ex-employee account could still approve payments in ERP (not used),0.00,Yes,audit finding,Unclassified
+EVT-0042,2026-06-19,IT,wrong permission group assigned to new joiner (admin instead of read),73.12,No,,Unclassified
+EVT-0043,2026-06-21,HR,mover kept old team folder access after transfer to Sales,222.43,No,,6.1.2
+EVT-0044,2026-06-27,Risk,"card testing attack, 5 small auths before block",25740.36,No,External fraud,4.5.1
+EVT-0045,2026-06-29,Operations,dispute accepted by mistake though merchant had evidence,3220.07,No,chargeback,7.1.1
+EVT-0046,2026-06-30,Operations,"payout engine restart caused re-send of yesterday's file, 35 items",8916.74,No,Other,Unclassified
+EVT-0047,2026-07-02,IT,"service account password shared in team chat, rotated",0.00,Yes,audit finding,Unclassified
+EVT-0048,2026-07-04,Operations,"Payout batch retried after timeout, 36 merchant payouts sent twice. Recovery requested.",8324.33,No,payments,Unclassified
+EVT-0049,2026-07-04,Risk,"card testing attack, 50 small auths before block",0.00,Yes,External fraud,2.1.1
+EVT-0050,2026-07-07,Operations,"Retry job ran on already-settled batch -> double payout, recall in progress",3368.83,No,Payout issue,Unclassified
+EVT-0051,2026-07-09,Operations,"Double payment found in recon, merchant M-74162, funds not returned yet",9063.39,No,Payout issue,7.1.3
+EVT-0052,2026-07-10,IT,contractor access still active 2 weeks after contract end,316.07,No,IT,Unclassified
+EVT-0053,2026-07-10,Customer Support,email with customer data sent to wrong merchant,1394.10,No,data breach,4.1.1
+EVT-0054,2026-07-12,Risk,"card testing attack, 17 small auths before block",20768.61,No,External fraud,2.1.1
+EVT-0055,2026-07-22,Operations,"Retry job ran on already-settled batch -> double payout, recall in progress",4897.17,No,Ops error,7.1.1
+EVT-0056,2026-07-22,Operations,"Retry job ran on already-settled batch -> double payout, recall in progress",3458.99,No,Other,7.1.3
+EVT-0057,2026-07-24,Operations,"payout engine restart caused re-send of yesterday's file, 19 items",7820.12,No,Payout issue,Unclassified
+EVT-0058,2026-07-26,Procurement,"partner bank file delivery late, payouts delayed",29092.02,No,3rd party,7.3.1
+EVT-0059,2026-07-27,Operations,representment sent without delivery proof,1059.44,No,disputes,7.1.1
+EVT-0060,2026-07-29,Operations,duplicate SEPA credit to merchant M-98382 - batch reprocessed by mistake,10776.66,No,Other,Unclassified
+EVT-0061,2026-07-30,Finance,ledger vs bank difference after FX revaluation,0.00,Yes,safeguarding,7.1.3
+EVT-0062,2026-07-30,Operations,late payout due to cut-off missed,6645.46,No,payments,Unclassified
+EVT-0063,2026-07-31,Compliance,"KYB file missing proof of address, merchant already live",4099.49,No,compliance,4.5.1
+EVT-0064,2026-08-01,Compliance,"monitoring rule disabled after release, 87 days no alerts",0.00,Yes,compliance,4.5.2
+EVT-0065,2026-08-07,Finance,employee redirected a merchant refund to own account,3604.43,No,finance,4.5.2
+EVT-0066,2026-08-09,IT,"service account password shared in team chat, rotated",0.00,Yes,IT,7.1.3
+EVT-0067,2026-08-18,Operations,"chargeback deadline missed, case auto-lost",5575.38,No,disputes,7.1.1
+EVT-0068,2026-08-22,Compliance,"monitoring rule disabled after release, 103 days no alerts",5118.87,No,TM,7.1.3
+EVT-0069,2026-08-23,IT,"service account password shared in team chat, rotated",357.26,No,,Unclassified
+EVT-0070,2026-08-28,Operations,dispute accepted by mistake though merchant had evidence,0.00,Yes,ops,7.1.1
+EVT-0071,2026-09-02,Risk,"card testing attack, 50 small auths before block",11854.60,No,External fraud,2.1.1
+EVT-0072,2026-09-03,Finance,fraud statistics report submitted late,1566.78,No,reg report,Unclassified
+EVT-0073,2026-09-04,Compliance,shell company detected 3 months after onboarding,15753.44,No,KYC/KYB,Unclassified
+EVT-0074,2026-09-04,Finance,incident report to supervisor sent after internal deadline,3151.72,No,reporting,7.1.2
+EVT-0075,2026-09-05,Operations,Ops re-released payouts thinking first run failed. 7 duplicates.,7923.72,No,payments,Unclassified
+EVT-0076,2026-09-05,Finance,ex-employee account could still approve payments in ERP (not used),56.36,No,IT,Unclassified
+EVT-0077,2026-09-06,IT,"Latency spike on core ledger API 18 min, unpatched node suspected",1643.02,No,IT,6.1.2
+EVT-0078,2026-09-08,IT,contractor access still active 2 weeks after contract end,0.00,Yes,user admin,Unclassified
+EVT-0079,2026-09-10,Operations,Ops re-released payouts thinking first run failed. 19 duplicates.,8421.70,No,Other,Unclassified
+EVT-0080,2026-09-10,Compliance,shell company detected 3 months after onboarding,19173.73,No,KYB,4.5.1
+EVT-0081,2026-09-11,Compliance,merchant onboarded without UBO registry check,3751.00,No,KYC/KYB,4.5.1
+EVT-0082,2026-09-11,Procurement,"card processor outage 49 min, SLA credits claimed",12409.06,No,3rd party,7.3.1
+EVT-0083,2026-09-13,Compliance,SAR filed after deadline due to backlog,9758.56,No,fin crime,4.5.2
+EVT-0084,2026-09-13,Operations,representment sent without delivery proof,4812.58,No,CB,7.1.1
+EVT-0085,2026-09-14,Compliance,prohibited goods found on merchant website after go-live,18130.30,No,compliance,4.2.4
+EVT-0086,2026-09-18,Risk,phishing: customer credentials used to move funds,0.00,Yes,Fraud - card,2.1.2
+EVT-0087,2026-09-20,Operations,Ops re-released payouts thinking first run failed. 5 duplicates.,11318.17,No,Payout issue,7.1.3
+EVT-0088,2026-09-20,IT,database failover took longer than RTO,1440.46,No,outage,6.1.2
+EVT-0089,2026-09-24,Operations,"Payout batch retried after timeout, 34 merchant payouts sent twice. Recovery requested.",3552.31,No,Payout issue,Unclassified
+EVT-0090,2026-09-25,IT,"Node restart needed after memory leak (known bug, fix in pending patch)",2461.87,No,IT,Unclassified
+EVT-0091,2026-09-27,Operations,"payout engine restart caused re-send of yesterday's file, 8 items",4711.83,No,Other,Unclassified
+EVT-0092,2026-10-07,HR,mover kept old team folder access after transfer to Sales,0.00,Yes,audit finding,Unclassified
+EVT-0093,2026-10-07,IT,Patch window postponed again due to release freeze,0.00,Yes,IT,Unclassified
+EVT-0094,2026-10-07,Operations,dispute accepted by mistake though merchant had evidence,4009.99,No,disputes,7.1.1
+EVT-0095,2026-10-10,Operations,Ops re-released payouts thinking first run failed. 4 duplicates.,10946.51,No,,Unclassified
+EVT-0096,2026-10-12,Operations,dispute accepted by mistake though merchant had evidence,3979.10,No,chargeback,6.2.3
+EVT-0097,2026-10-18,Operations,"Retry job ran on already-settled batch -> double payout, recall in progress",10586.43,No,operations,Unclassified
+EVT-0098,2026-10-19,Operations,Ops re-released payouts thinking first run failed. 33 duplicates.,8755.23,No,ops - manual,7.1.1
+EVT-0099,2026-10-19,IT,contractor access still active 2 weeks after contract end,229.62,No,access,Unclassified
+EVT-0100,2026-10-19,IT,database failover took longer than RTO,7853.89,No,outage,Unclassified
+EVT-0101,2026-10-19,Finance,"safeguarding recon break, shortfall covered next day",0.00,Yes,safeguarding,7.1.3
+EVT-0102,2026-10-21,Operations,Ops re-released payouts thinking first run failed. 21 duplicates.,11799.49,No,Other,Unclassified
+EVT-0103,2026-10-21,Customer Support,support agent shared transaction list with unverified caller,7589.22,No,privacy,4.1.1
+EVT-0104,2026-10-25,IT,"user in two conflicting roles after transfer, found by chance",0.00,Yes,access,Unclassified
+EVT-0105,2026-10-26,IT,database failover took longer than RTO,13938.31,No,outage,6.1.2
+EVT-0106,2026-10-27,Risk,"account takeover on merchant dashboard, payout IBAN changed by fraudster",0.00,Yes,fraud,2.1.3
+EVT-0107,2026-10-27,Operations,late payout due to cut-off missed,818.20,No,payout issue,Unclassified
+EVT-0108,2026-10-28,Finance,temporary access to treasury portal never removed,0.00,Yes,IT,Unclassified
+EVT-0109,2026-10-29,IT,"user in two conflicting roles after transfer, found by chance",109.05,No,Other,Unclassified
+EVT-0110,2026-11-01,HR,mover kept old team folder access after transfer to Sales,0.00,Yes,HR process,Unclassified
+EVT-0111,2026-11-01,Risk,phishing: customer credentials used to move funds,4628.36,No,fraud,2.1.2
+EVT-0112,2026-11-01,Risk,"account takeover on merchant dashboard, payout IBAN changed by fraudster",5435.19,No,Fraud - card,2.1.3
+EVT-0113,2026-11-07,Operations,"payout engine restart caused re-send of yesterday's file, 33 items",10358.38,No,Other,Unclassified
+EVT-0114,2026-11-07,HR,"new joiner started without laptop access, temp shared login used",0.00,Yes,audit finding,Unclassified
+EVT-0115,2026-11-07,Operations,dispute accepted by mistake though merchant had evidence,1048.16,No,chargeback,Unclassified
+EVT-0116,2026-11-09,HR,mover kept old team folder access after transfer to Sales,407.20,No,HR process,Unclassified
+EVT-0117,2026-11-12,IT,"employee locked out after role change, had to re-request 3 groups",134.84,No,access,3.1.1
+EVT-0118,2026-11-13,HR,mover kept old team folder access after transfer to Sales,288.47,No,access,7.1.2
+EVT-0119,2026-11-14,Finance,ex-employee account could still approve payments in ERP (not used),0.00,Yes,Other,Unclassified
+EVT-0120,2026-11-14,Finance,fraud statistics report submitted late,0.00,Yes,regulatory,7.1.2
+EVT-0121,2026-11-17,Finance,finance analyst could create and approve vendor (SoD gap),0.00,Yes,IT,4.1.1
+EVT-0122,2026-11-17,Risk,"card testing attack, 81 small auths before block",10849.78,No,Fraud - card,3.1.2
+EVT-0123,2026-11-22,Finance,temporary access to treasury portal never removed,0.00,Yes,access,Unclassified
+EVT-0124,2026-11-24,IT,Monitoring alert: TLS library on 4 hosts out of support,0.00,Yes,,6.1.2
+EVT-0125,2026-11-25,IT,database failover took longer than RTO,16072.40,No,infra,7.1.2
